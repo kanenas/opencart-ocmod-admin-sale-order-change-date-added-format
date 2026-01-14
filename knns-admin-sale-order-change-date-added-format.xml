@@ -9,7 +9,7 @@
 	<file path="admin/controller/sale/order.php" error="log">
 		<operation error="skip">
 			<search><![CDATA['date_added'    => date($this->language->get('date_format_short'), strtotime($result['date_added'])),]]></search>
-			<add position="replace"><![CDATA['date_added'    => date("d/m/Y h:i:s", strtotime($result['date_added'])),]]></add>
+			<add position="replace"><![CDATA['date_added'    => date("d/m/Y H:i:s", strtotime($result['date_added'])),]]></add>
 		</operation>
 	</file>
 </modification>
